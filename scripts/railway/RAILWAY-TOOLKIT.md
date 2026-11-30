@@ -221,7 +221,7 @@ If you need direct database access:
 # RAILWAY_TCP_PROXY_DOMAIN and RAILWAY_TCP_PROXY_PORT
 
 # Connect via psql
-psql "postgresql://postgres:kXOyoJTnDLmQAyTsTFwemXOabfQxylXn@[TCP_HOST]:[TCP_PORT]/railway"
+psql "postgresql://postgres:<REDACTED-rotated-password>@[TCP_HOST]:[TCP_PORT]/railway"
 
 # Or use DATABASE_PUBLIC_URL from variables
 ```

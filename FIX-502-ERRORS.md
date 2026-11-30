@@ -24,7 +24,7 @@ Go to Railway Dashboard → Shine Dev Environment → Settings → Shared Variab
 ```
 DB_HOST=postgres.railway.internal
 DB_USERNAME=postgres
-DB_PASSWORD=kXOyoJTnDLmQAyTsTFwemXOabfQxylXn
+DB_PASSWORD=<REDACTED-rotated-password>
 DB_PORT=5432
 DB_DATABASE=railway
 DB_CONNECTION=pgsql

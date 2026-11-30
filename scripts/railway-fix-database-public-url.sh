@@ -5,7 +5,7 @@ echo "🔧 Fixing DATABASE_PUBLIC_URL for All Services"
 echo "==============================================="
 echo ""
 
-CORRECT_PASSWORD="kXOyoJTnDLmQAyTsTFwemXOabfQxylXn"
+CORRECT_PASSWORD="<REDACTED-rotated-password>"
 CORRECT_HOST="postgres.railway.internal"
 CORRECT_PORT="5432"
 CORRECT_DATABASE="railway"
