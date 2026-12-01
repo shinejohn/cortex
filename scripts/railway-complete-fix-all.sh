@@ -6,7 +6,7 @@ echo "================================================"
 echo ""
 
 # Database configuration
-CORRECT_PASSWORD="kXOyoJTnDLmQAyTsTFwemXOabfQxylXn"
+CORRECT_PASSWORD="<REDACTED-rotated-password>"
 DB_HOST="postgres.railway.internal"
 DB_PORT="5432"
 DB_DATABASE="railway"
