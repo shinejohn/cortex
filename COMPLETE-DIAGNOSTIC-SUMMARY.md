@@ -66,7 +66,7 @@ DB_HOST=postgres.railway.internal
 DB_PORT=5432
 DB_DATABASE=railway
 DB_USERNAME=postgres
-DB_PASSWORD=kXOyoJTnDLmQAyTsTFwemXOabfQxylXn
+DB_PASSWORD=<REDACTED-rotated-password>
 ```
 
 Applied to:
